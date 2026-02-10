@@ -40,7 +40,6 @@ A personal expense management application designed to help users effectively tra
 **Savings Goals**
 <p>
   <img src="https://github.com/user-attachments/assets/7790ad76-7650-48d7-99a6-43128a980a31" width="800" alt="Savings Goals" />
-</p> in your project root and add your screenshot images there.
 
 ## 🛠 Tech Stack
 - **Language**: Java 21
