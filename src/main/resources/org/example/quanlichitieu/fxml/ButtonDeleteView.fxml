@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.HBox?>
+
+<HBox alignment="CENTER" stylesheets="@../css/button.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+    <Button fx:id="btnDelete" mnemonicParsing="false" styleClass="delete_button" text="Delete">
+        <HBox.margin>
+            <Insets />
+        </HBox.margin>
+    </Button>
+</HBox>

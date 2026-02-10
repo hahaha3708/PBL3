@@ -1,0 +1,135 @@
+.root {
+   -fx-background-color: linear-gradient(to bottom right, #2980b9, #6dd5fa, #ffffff);
+   -fx-font-family: "Segoe UI", sans-serif;
+}
+
+* {
+    -primary-color: #3498db;
+    -primary-dark: #2980b9;
+    -accent-color: #2ecc71;
+    -primary-hover: #2980b9;       /* 10% darker primary */
+    -accent-hover: #27ae60;        /* 10% darker accent */
+    -primary-pressed: #2573a7;     /* 20% darker primary */
+    -accent-pressed: #239a5a;      /* 20% darker accent */
+    -text-color: #2c3e50;
+    -error-color: #e74c3c;
+    -light-gray: #ecf0f1;
+    -shadow-color: rgba(0,0,0,0.2);
+    -accent-pressed-text: #27ae60; /* For hyperlink pressed state */
+}
+
+/* Main container styling with improved shadow */
+.anchor-pane {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-background-radius: 15px;
+    -fx-effect: dropshadow(gaussian, -shadow-color, 15, 0.2, 0, 5);
+    -fx-padding: 20px;
+}
+
+/* Header icon styling */
+.font-icon {
+    -fx-fill: linear-gradient(to bottom right, #3498db, #2ecc71);
+    -fx-effect: dropshadow(gaussian, -shadow-color, 8, 0.4, 0, 2);
+}
+
+/* Header label styling */
+HBox #lblHeader {
+    -fx-text-fill: -text-color;
+    -fx-font-weight: bold;
+    -fx-font-size: 22px;
+    -fx-effect: dropshadow(one-pass-box, rgba(255,255,255,0.6), 1, 0, 0, 1);
+}
+
+/* Form containers */
+HBox {
+    -fx-spacing: 10;
+}
+
+/* Form field labels */
+#lblUsername, #lblPassword {
+    -fx-text-fill: -text-color;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+/* Text fields styling with enhanced look */
+.text-field, .password-field, #txtUsername, #txtPassword {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-font-size: 14px;
+    -fx-prompt-text-fill: #95a5a6;
+    -fx-padding: 8px;
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.05), 5, 0, 0, 1);
+}
+
+#txtUsername:focused, #txtPassword:focused {
+    -fx-border-color: -primary-color;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(three-pass-box, rgba(52, 152, 219, 0.4), 8, 0, 0, 0);
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+}
+
+/* Message label styling */
+#lblMessage {
+    -fx-text-fill: -error-color;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 5px;
+    -fx-alignment: center;
+}
+
+/* Button styling with gradient and improved effects */
+.mfx-button {
+    -fx-background-color: linear-gradient(to right, -primary-color, -accent-color);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 30px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 3);
+    -fx-padding: 10px 20px;
+    -fx-font-size: 16px;
+}
+
+.mfx-button:hover {
+    -fx-background-color: linear-gradient(to right, -primary-hover, -accent-hover);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 15, 0, 0, 5);
+}
+
+.mfx-button:pressed {
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+    -fx-background-color: linear-gradient(to right, -primary-color, -accent-color);
+}
+
+.hyperlink {
+    -fx-text-fill: -primary-color;
+    -fx-border-color: transparent;
+    -fx-underline: false;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.hyperlink:hover {
+    -fx-text-fill: -accent-color;
+    -fx-underline: false;
+    -fx-effect: dropshadow(one-pass-box, rgba(46, 204, 113, 0.2), 3, 0, 0, 0);
+}
+
+.hyperlink:pressed {
+    -fx-text-fill: derive(-accent-color, -10%);
+}
+
+HBox .label {
+    -fx-text-fill: -text-color;
+}
+
+VBox {
+    -fx-spacing: 15;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}

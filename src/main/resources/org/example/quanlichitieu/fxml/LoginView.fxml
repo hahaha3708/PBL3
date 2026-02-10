@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="400.0" stylesheets="@../css/login.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.quanlichitieu.view.LoginController">
+   <children>
+      <VBox alignment="TOP_CENTER" layoutX="143.0" layoutY="142.0" prefHeight="200.0" prefWidth="100.0" AnchorPane.bottomAnchor="100.0" AnchorPane.leftAnchor="25.0" AnchorPane.rightAnchor="25.0" AnchorPane.topAnchor="100.0">
+         <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+            <VBox.margin>
+               <Insets bottom="20.0" top="20.0" />
+            </VBox.margin>
+            <FontIcon iconLiteral="fas-wallet" iconSize="100" styleClass="font-icon" textAlignment="CENTER" HBox.hgrow="NEVER" />
+            <Label fx:id="lblHeader" alignment="CENTER" contentDisplay="CENTER" prefWidth="200.0" text="QUẢN LÝ CHI TIÊU" textAlignment="CENTER" wrapText="true" HBox.hgrow="NEVER">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+         </HBox>
+         <HBox alignment="CENTER" prefHeight="50.0" prefWidth="200.0" spacing="5.0">
+            <Label fx:id="lblUsername" prefHeight="20.0" prefWidth="110.0" stylesheets="@../css/login.css" text="Tên đăng nhập">
+               <font>
+                  <Font name="Consolas Bold" size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+            </Label>
+            <TextField fx:id="txtUsername" prefHeight="35.0" prefWidth="200.0" promptText="Nhập tên đăng nhập" styleClass="text-field">
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+            </TextField>
+         </HBox>
+         <HBox alignment="CENTER" prefHeight="50.0" prefWidth="200.0" spacing="5.0">
+            <Label fx:id="lblPassword" prefHeight="18.0" prefWidth="110.0" text="Mật khẩu">
+               <font>
+                  <Font name="Consolas Bold" size="14.0" />
+               </font>
+            </Label>
+            <PasswordField fx:id="txtPassword" prefHeight="35.0" prefWidth="200.0" promptText="Nhập mật khẩu" styleClass="password-field">
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+            </PasswordField>
+         </HBox>
+         <HBox alignment="CENTER_RIGHT" minWidth="-Infinity" prefHeight="30.0" prefWidth="100.0" VBox.vgrow="NEVER">
+            <Hyperlink onAction="#goToForgotPasswordView" text="Quên mật khẩu ?" textAlignment="CENTER" />
+         </HBox>
+         <HBox alignment="CENTER" prefHeight="40.0" prefWidth="200.0" VBox.vgrow="NEVER">
+            <Label fx:id="lblMessage" />
+         </HBox>
+         <MFXButton buttonType="RAISED" depthLevel="LEVEL0" onAction="#onLoginButtonClicked" prefHeight="50.0" prefWidth="150.0" text="Đăng nhập" textAlignment="CENTER" VBox.vgrow="NEVER">
+            <font>
+               <Font name="Consolas" size="20.0" />
+            </font>
+            <VBox.margin>
+               <Insets top="10.0" />
+            </VBox.margin>
+         </MFXButton>
+         <HBox alignment="CENTER" prefHeight="30.0" prefWidth="200.0" VBox.vgrow="NEVER">
+            <VBox.margin>
+               <Insets top="20.0" />
+            </VBox.margin>
+            <Label text="Chưa có tài khoản ?">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Hyperlink alignment="CENTER" contentDisplay="TEXT_ONLY" onAction="#goToRegisterView" text="Đăng ký ngay" HBox.hgrow="NEVER">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Hyperlink>
+         </HBox>
+      </VBox>
+   </children>
+</AnchorPane>

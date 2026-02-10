@@ -1,0 +1,9 @@
+.box-transaction {
+    -fx-background-radius: 10px;
+    -fx-text-fill: white;
+    -fx-fill: white;
+    -fx-border-radius: 10px;
+}
+.box-transaction Label{
+    -fx-text-fill: white;
+}

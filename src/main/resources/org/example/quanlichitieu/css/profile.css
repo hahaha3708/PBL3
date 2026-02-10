@@ -1,0 +1,118 @@
+/* CSS cho TabPane trong JavaFX */
+
+/* Styling cho toàn bộ TabPane */
+.tab-pane {
+    -fx-background-color: #fafafa;
+    -fx-margin: 10px;
+}
+.tab-pane .tab-header-background{
+    -fx-background-color: white;
+}
+
+.tab-pane .tab-header-area {
+    -fx-background-color: #d0ebff;
+    -fx-padding: 0;
+}
+
+.tab-pane .tab {
+    -fx-background-color:#ffe4e1;
+    -fx-padding: 10px 20px 8px 20px;
+    -fx-border-color: transparent;
+    -fx-border-radius: 5px;
+    -fx-focus-color: #f8f8f8;
+}
+.tab-pane .tab:focused {
+    -fx-focus-color: #d0ebff;
+    -fx-faint-focus-color: #d0ebff;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #d0ebff;
+    -fx-padding: 10px 20px 8px 20px;
+    -fx-selection-bar: #d0ebff;
+}
+
+
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #555;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-weight: bold;
+    -fx-selection-bar: #d0ebff;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #0078d4;
+    -fx-font-weight: bold;
+    -fx-selection-bar: #d0ebff;
+}
+
+
+.tab-pane .tab-content-area {
+    -fx-background-color: #ffffff;
+}
+
+
+.input-field {
+    -fx-background-color: transparent;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5px;
+    -fx-font-size: 16px;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+}
+
+.input-field:focused {
+    -fx-border-color: #007bff;
+    -fx-background-color: white;
+}
+.input-field:selected {
+    -fx-border-color: #007bff;
+}
+
+#roleComboBox .list-view{
+    -fx-background-color: white;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5px;
+}
+
+#roleComboBox .list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #333;
+    -fx-padding: 5px;
+    -fx-font-size: 16px;
+    -fx-border-color: transparent;
+    -fx-alignment: center;
+    -fx-font-weight: bold;
+}
+
+#btnSave, #btnChangePassword {
+    -fx-background-color: #28a745;
+    -fx-text-fill: white;
+    -fx-padding: 10px 20px;
+    -fx-font-size: 14px;
+    -fx-border-radius: 5px;
+    -fx-effect: dropshadow(gaussian, #ffffff, 10, 0.2, 0, 5);
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+
+}
+#btnSave:hover {
+    -fx-background-color: #218838;
+    -fx-effect: dropshadow(gaussian, #ffffff, 10, 0.2, 0, 5);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-translate-x: true;
+    -fx-translate-y: true;
+}
+
+.combo-box .label {
+    -fx-alignment: center;
+}
+.label-info {
+    -fx-text-fill: #808080;
+    -fx-font-size: 14px;
+    -fx-padding: 5px;
+    -fx-font-weight: bold;
+}

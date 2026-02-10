@@ -1,0 +1,6 @@
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Button fx:id="btnAdd" onAction="#onAddButtonClicked" text="Thêm" styleClass="btn-add"/>
+        <Button fx:id="btnEdit" onAction="#onEditButtonClicked" text="Sửa" styleClass="btn-edit"/>
+        <Button fx:id="btnDelete" onAction="#onDeleteButtonClicked" text="Xóa" styleClass="btn-delete"/>
+        <Button fx:id="btnWithdraw" onAction="#onWithdrawButtonClicked" text="Rút tiền" styleClass="btn-withdraw"/>
+    </HBox> 

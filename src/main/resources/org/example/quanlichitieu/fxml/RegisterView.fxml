@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<?import javafx.scene.control.PasswordField?>
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.quanlichitieu.view.RegisterController">
+    <children>
+        <VBox alignment="TOP_CENTER" layoutX="143.0" layoutY="142.0" prefHeight="200.0" prefWidth="100.0" AnchorPane.bottomAnchor="25.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0" AnchorPane.topAnchor="25.0">
+            <children>
+                <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                    <children>
+                        <FontIcon iconLiteral="fas-user-plus" iconSize="80" textAlignment="CENTER" HBox.hgrow="NEVER" />
+                        <Label contentDisplay="CENTER" text="ĐĂNG KÝ TÀI KHOẢN" textAlignment="CENTER" wrapText="true" HBox.hgrow="NEVER">
+                            <font>
+                                <Font name="System Bold" size="24.0" />
+                            </font>
+                        </Label>
+                    </children>
+                    <VBox.margin>
+                        <Insets bottom="20.0" top="20.0" />
+                    </VBox.margin>
+                </HBox>
+                <HBox alignment="CENTER" prefHeight="50.0" prefWidth="200.0" spacing="5.0">
+                    <children>
+                        <Label prefHeight="20.0" prefWidth="130.0" text="Họ và tên">
+                            <font>
+                                <Font name="Consolas" size="16.0" />
+                            </font>
+                            <HBox.margin>
+                                <Insets />
+                            </HBox.margin>
+                        </Label>
+                        <TextField fx:id="txtFullName" prefHeight="35.0" prefWidth="200.0" promptText="Nhập họ và tên" HBox.hgrow="NEVER">
+                            <padding>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </padding>
+                        </TextField>
+                    </children>
+                </HBox>
+                <HBox alignment="CENTER" prefHeight="50.0" prefWidth="200.0" spacing="5.0">
+                    <children>
+                        <Label prefHeight="18.0" prefWidth="130.0" text="SĐT">
+                            <font>
+                                <Font name="Consolas" size="16.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtPhone" prefHeight="35.0" prefWidth="200.0" promptText="Nhập số điện thoại" HBox.hgrow="NEVER">
+                            <padding>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </padding>
+                        </TextField>
+                    </children>
+                </HBox>
+                <HBox alignment="CENTER" prefHeight="50.0" prefWidth="200.0" spacing="5.0">
+                    <children>
+                        <Label prefHeight="20.0" prefWidth="170.0" text="Tên đăng nhập">
+                            <font>
+                                <Font name="Consolas" size="16.0" />
+                            </font>
+                            <HBox.margin>
+                                <Insets />
+                            </HBox.margin>
+                        </Label>
+                        <TextField fx:id="txtUserName" prefHeight="35.0" prefWidth="200.0" promptText="Nhập tên đăng nhập" HBox.hgrow="NEVER">
+                            <padding>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </padding>
+                        </TextField>
+                    </children>
+                </HBox>
+                <HBox alignment="CENTER" prefHeight="50.0" prefWidth="200.0" spacing="5.0">
+                    <children>
+                        <Label prefHeight="20.0" prefWidth="130.0" text="Mật khẩu">
+                            <font>
+                                <Font name="Consolas" size="16.0" />
+                            </font>
+                            <HBox.margin>
+                                <Insets />
+                            </HBox.margin>
+                        </Label>
+                        <PasswordField fx:id="txtPassword" prefHeight="35.0" prefWidth="200.0" promptText="Nhập mật khẩu" HBox.hgrow="NEVER">
+                            <padding>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </padding>
+                        </PasswordField>
+                    </children>
+                </HBox>
+                <HBox alignment="CENTER" prefHeight="50.0" prefWidth="200.0" spacing="5.0">
+                    <children>
+                        <Label prefHeight="20.0" prefWidth="130.0" text="Câu hỏi">
+                            <font>
+                                <Font name="Consolas" size="16.0" />
+                            </font>
+                            <HBox.margin>
+                                <Insets />
+                            </HBox.margin>
+                        </Label>
+                        <ComboBox fx:id="cbxQuestion" prefHeight="35.0" prefWidth="200.0" promptText="Chọn câu hỏi bảo mật" HBox.hgrow="NEVER">
+                            <padding>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </padding>
+                        </ComboBox>
+                    </children>
+                </HBox>
+                <HBox alignment="CENTER" prefHeight="50.0" prefWidth="200.0" spacing="5.0">
+                    <children>
+                        <Label prefHeight="20.0" prefWidth="130.0" text="Câu trả lời">
+                            <font>
+                                <Font name="Consolas" size="16.0" />
+                            </font>
+                            <HBox.margin>
+                                <Insets />
+                            </HBox.margin>
+                        </Label>
+                        <TextField fx:id="txtAnswer" prefHeight="35.0" prefWidth="200.0" promptText="Nhập câu trả lời" HBox.hgrow="NEVER">
+                            <padding>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </padding>
+                        </TextField>
+                    </children>
+                </HBox>
+                <HBox alignment="CENTER" fillHeight="false" prefHeight="30.0" prefWidth="400.0" VBox.vgrow="NEVER">
+                    <children>
+                        <Label fx:id="lblMassage" alignment="CENTER" prefHeight="30.0" prefWidth="200.0" textAlignment="CENTER" HBox.hgrow="NEVER" />
+                    </children>
+                </HBox>
+                <MFXButton buttonType="RAISED" depthLevel="LEVEL0" onAction="#onRegisterButtonClicked" prefHeight="50.0" prefWidth="150.0" text="Đăng ký" textAlignment="CENTER" VBox.vgrow="NEVER">
+                    <font>
+                        <Font name="Consolas" size="20.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </MFXButton>
+                <HBox alignment="CENTER" prefHeight="30.0" prefWidth="200.0" VBox.vgrow="NEVER">
+                    <VBox.margin>
+                        <Insets top="20.0" />
+                    </VBox.margin>
+                    <children>
+                        <Label text="Đã có tài khoản ?">
+                            <font>
+                                <Font size="14.0" />
+                            </font>
+                        </Label>
+                        <Hyperlink alignment="CENTER" contentDisplay="TEXT_ONLY" onAction="#goToLoginView" text="Đăng nhập ngay" HBox.hgrow="NEVER">
+                            <font>
+                                <Font size="14.0" />
+                            </font>
+                        </Hyperlink>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

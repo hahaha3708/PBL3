@@ -1,0 +1,21 @@
+.siderBar{
+    -fx-background-color: #000080;
+}
+.btnMethod{
+    -fx-background-color: #000080;
+    -fx-text-fill: white
+}
+.icon{
+    -fx-background-color: #000080;
+    -fx-fill: white;
+}
+.fakeButton{
+    -fx-background-color: #000080;
+    -fx-text-fill: white;
+}
+.fakeButton:hover{
+    -fx-background-color: #F7931E;
+}
+.fakeButton:hover .btnMethod{
+    -fx-background-color: #F7931E;
+}

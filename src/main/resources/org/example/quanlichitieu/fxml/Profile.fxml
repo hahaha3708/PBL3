@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<TabPane fx:id="tabPane" focusTraversable="false" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" stylesheets="@../css/profile.css" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.quanlichitieu.view.UserProfileController">
+  <tabs>
+    <Tab closable="false" text="Thông tin người dùng">
+      <content>
+        <AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="0.0" minWidth="0.0" prefHeight="600.0" prefWidth="600.0">
+               <children>
+                  <VBox alignment="CENTER" layoutX="200.0" layoutY="116.0" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" AnchorPane.bottomAnchor="25.0" AnchorPane.leftAnchor="25.0" AnchorPane.rightAnchor="25.0" AnchorPane.topAnchor="25.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <ImageView fx:id="avatarView" fitHeight="100.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../images/avatar.jpg" />
+                                 </image>
+                              </ImageView>
+                              <VBox alignment="CENTER" prefHeight="200.0" prefWidth="200.0" spacing="5.0">
+                                 <children>
+                                    <Label fx:id="lblFullName" text="Nguyễn Duy Duong">
+                                       <font>
+                                          <Font name="System Bold" size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label text="Việt Nam" textFill="GREY">
+                                       <font>
+                                          <Font name="System Bold" size="14.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="600.0" spacing="100.0">
+                           <children>
+                              <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="200.0" spacing="5.0">
+                                 <children>
+                                    <Label styleClass="label-info" text="Họ và tên">
+                                       <font>
+                                          <Font name="System Bold" size="14.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="fullNameField" alignment="CENTER" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="200.0" styleClass="input-field" text="Nguyên" />
+                                 </children>
+                              </VBox>
+                              <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="200.0" spacing="5.0">
+                                 <children>
+                                    <Label styleClass="label-info" text="Tên đăng nhập">
+                                       <font>
+                                          <Font name="System Bold" size="16.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="userNameField" alignment="CENTER" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="250.0" styleClass="input-field" />
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="600.0" spacing="100.0">
+                           <children>
+                              <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="200.0" spacing="5.0">
+                                 <children>
+                                    <Label styleClass="label-info" text="Số điện thoại">
+                                       <font>
+                                          <Font name="System Bold" size="14.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="phoneField" alignment="CENTER" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="200.0" styleClass="input-field" />
+                                 </children>
+                              </VBox>
+                              <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="200.0" spacing="5.0">
+                                 <children>
+                                    <Label fx:id="lblRole" styleClass="label-info" text="Vai trò">
+                                       <font>
+                                          <Font name="System Bold" size="14.0" />
+                                       </font>
+                                    </Label>
+                                    <ComboBox fx:id="roleComboBox" disable="true" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="200.0" styleClass="input-field" />
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="80.0" prefWidth="200.0">
+                           <children>
+                              <Button fx:id="btnSave" mnemonicParsing="false" onAction="#onSaveButtonClicked" text="Lưu thay đổi" textAlignment="CENTER">
+                                 <font>
+                                    <Font name="System Bold" size="20.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children></AnchorPane>
+      </content>
+    </Tab>
+    <Tab text="Đổi mật khẩu">
+      <content>
+        <AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308">
+               <children>
+                  <VBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" AnchorPane.bottomAnchor="50.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0" AnchorPane.topAnchor="50.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <VBox alignment="CENTER" prefHeight="200.0" prefWidth="200.0" spacing="5.0">
+                                 <children>
+                                    <Label text="Đổi mật khẩu">
+                                       <font>
+                                          <Font name="System Bold" size="24.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0" spacing="10.0">
+                           <children>
+                              <Label prefWidth="130.0" styleClass="label-info" text="Mật khẩu hiện tại">
+                                 <font>
+                                    <Font name="System Bold" size="12.0" />
+                                 </font>
+                              </Label>
+                              <PasswordField fx:id="passwordField" accessibleRole="PASSWORD_FIELD" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="200.0" styleClass="input-field" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0" spacing="10.0">
+                           <children>
+                              <Label prefWidth="130.0" styleClass="label-info" text="Mật khẩu mới">
+                                 <font>
+                                    <Font name="System Bold" size="12.0" />
+                                 </font>
+                              </Label>
+                              <PasswordField fx:id="newPasswordField" accessibleRole="PASSWORD_FIELD" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="200.0" styleClass="input-field" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0" spacing="10.0">
+                           <children>
+                              <Label prefWidth="130.0" styleClass="label-info" text="Nhắc lại mật khẩu">
+                                 <font>
+                                    <Font name="System Bold" size="12.0" />
+                                 </font>
+                              </Label>
+                              <PasswordField fx:id="rePasswordField" accessibleRole="PASSWORD_FIELD" alignment="CENTER" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="200.0" styleClass="input-field" />
+                           </children>
+                        </HBox>
+                        <Button fx:id="btnChangePassword" alignment="CENTER" mnemonicParsing="false" onAction="#onChangePasswordButtonClicked" text="Đổi mật khẩu" textAlignment="CENTER">
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets top="20.0" />
+                           </VBox.margin>
+                        </Button>
+                     </children>
+                  </VBox>
+               </children></AnchorPane>
+      </content>
+    </Tab>
+    <Tab text="Đổi câu hỏi bảo mật">
+      <content>
+        <AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308">
+               <VBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" AnchorPane.bottomAnchor="50.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0" AnchorPane.topAnchor="50.0">
+                  <children>
+                     <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                        <children>
+                           <VBox alignment="CENTER" prefHeight="200.0" prefWidth="200.0" spacing="5.0">
+                              <children>
+                                 <Label text="Đổi câu hỏi bảo mật">
+                                    <font>
+                                       <Font name="System Bold" size="18.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                           </VBox>
+                        </children>
+                     </HBox>
+                     <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0" spacing="10.0">
+                        <children>
+                           <Label prefWidth="130.0" styleClass="label-info" text="Mật khẩu hiện tại">
+                              <font>
+                                 <Font name="System Bold" size="12.0" />
+                              </font>
+                           </Label>
+                           <PasswordField fx:id="securityPasswordField" accessibleRole="PASSWORD_FIELD" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="200.0" styleClass="input-field" />
+                        </children>
+                     </HBox>
+                     <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0" spacing="10.0">
+                        <children>
+                           <Label prefWidth="130.0" styleClass="label-info" text="Câu hỏi bảo mật">
+                              <font>
+                                 <Font name="System Bold" size="12.0" />
+                              </font>
+                           </Label>
+                           <ComboBox fx:id="securityQuestionComboBox" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="200.0" styleClass="input-field" />
+                        </children>
+                     </HBox>
+                     <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0" spacing="10.0">
+                        <children>
+                           <Label prefWidth="130.0" styleClass="label-info" text="Câu trả lời">
+                              <font>
+                                 <Font name="System Bold" size="12.0" />
+                              </font>
+                           </Label>
+                           <TextField fx:id="securityAnswerField" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="200.0" styleClass="input-field" />
+                        </children>
+                     </HBox>
+                     <Button fx:id="btnChangeSecurityQuestion" alignment="CENTER" mnemonicParsing="false" onAction="#onChangeSecurityQuestionButtonClicked" text="Đổi câu hỏi bảo mật" textAlignment="CENTER">
+                        <font>
+                           <Font name="System Bold" size="20.0" />
+                        </font>
+                        <VBox.margin>
+                           <Insets top="20.0" />
+                        </VBox.margin>
+                     </Button>
+                  </children>
+               </VBox>
+        </AnchorPane>
+      </content>
+    </Tab>
+  </tabs>
+</TabPane>

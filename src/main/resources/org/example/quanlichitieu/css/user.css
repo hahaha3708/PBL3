@@ -1,0 +1,112 @@
+/* Main container */
+.grid-pane {
+    -fx-background-color: white;
+}
+
+/* Search box styling */
+.search-box {
+    -fx-background-color: #f5f5f5;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: #e0e0e0;
+}
+
+.search-field {
+    -fx-background-color: transparent;
+    -fx-prompt-text-fill: #757575;
+}
+
+.search-button {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.search-button:hover {
+    -fx-background-color: rgba(200, 200, 200, 0.2);
+}
+
+/* Action buttons */
+.action-button {
+    -fx-background-color: #29C36A;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+}
+
+.action-button:hover {
+    -fx-background-color: #1DB45B;
+}
+
+.data-table {
+    -fx-background-color: white;
+    -fx-table-cell-border-color: transparent;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+}
+
+.data-table .column-header {
+    -fx-background-color: #f0f0f0;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #e0e0e0;
+    -fx-padding: 10 5;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}
+
+.data-table .column-header-background {
+    -fx-background-color: #f0f0f0;
+    -fx-font-size: 16px;
+    -fx-font-family: "Segoe UI";
+}
+
+.data-table .table-cell {
+    -fx-alignment: center;
+    -fx-text-fill: #333;
+    -fx-font-size: 14px;
+    -fx-padding: 8 5;
+}
+
+.data-table .table-row-cell {
+    -fx-background-color: white;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #f0f0f0;
+}
+
+.data-table .table-row-cell:selected {
+    -fx-text-fill: orange;
+    -fx-background-color: rgba(0,0,0,0.04);
+}
+
+/* Table buttons */
+.data-table .button {
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-padding: 5 10;
+    -fx-min-width: 80;
+}
+
+.data-table .button:hover {
+    -fx-opacity: 0.8;
+}
+
+.data-table .button .ikonli-font-icon {
+    -fx-icon-size: 16;
+}
+
+.income-amount {
+    -fx-text-fill: #29C36A;
+    -fx-font-weight: bold;
+}
+
+.expense-amount {
+    -fx-text-fill: #C2493C;
+    -fx-font-weight: bold;
+}
+
+.status-bar {
+    -fx-background-color: #f5f5f5;
+    -fx-border-width: 1 0 0 0;
+    -fx-border-color: #e0e0e0;
+}
+
