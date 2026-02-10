@@ -14,15 +14,22 @@ A personal expense management application designed to help users effectively tra
 - **Modern Interface**: Utilizes MaterialFX and ControlsFX for the best user experience.
 
 ## 📸 Screenshots
-*(Please update the image paths below with your actual screenshots)*
 
-| Login Screen | Dashboard |
-|:---:|:---:|
-| ![Login Screen](docs/images/login.png) | ![Dashboard](docs/images/dashboard.png) |
+### 1. Login & Dashboard
+**Login Screen**
+<img src="https://github.com/user-attachments/assets/ca5aa775-18a3-401c-af8a-b2004803bd2e" width="300" />
 
-| Transaction List | Savings Goals |
-|:---:|:---:|
-| ![Transactions](docs/images/transactions.png) | ![Savings](docs/images/savings.png) |
+**Dashboard Overview**
+<img src="https://github.com/user-attachments/assets/e9e6559b-a16b-4e50-9699-75ec8e83e90d" width="700" />
+
+---
+
+### 2. Management Features
+**Transaction List**
+<img src="https://github.com/user-attachments/assets/f602a2da-35e4-42ce-97c5-c712c5c6b9e9" width="700" />
+
+**Savings Goals**
+<img src="https://github.com/user-attachments/assets/7790ad76-7650-48d7-99a6-43128a980a31" width="700" />
 
 > **Note**: Create a folder named `docs/images` in your project root and add your screenshot images there.
 
